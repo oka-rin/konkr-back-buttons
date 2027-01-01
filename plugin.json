@@ -1,0 +1,10 @@
+{
+  "name": "KONKR Back Buttons",
+  "author": "oka-rin",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["controller", "konkr", "armada"],
+    "description": "Map the two rear grip buttons on KONKR Pocket FIT Elite."
+  }
+}
